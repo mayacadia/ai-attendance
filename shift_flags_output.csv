@@ -1,0 +1,311 @@
+Employee ID,date,observed_shift,pred_morning,pred_mid,pred_late,pred_graveyard,predicted_shift,flagged,remark
+101,8/1/2025,graveyard,-0.079458994,0,0.2993862172843139,0.7793853161806525,graveyard,FALSE,ok — matches predicted
+101,8/2/2025,late,-0.079105941,0,0.6993655778288401,0.37934160718498944,late,FALSE,ok — matches predicted
+101,8/3/2025,graveyard,-0.078741557,0,0.29938452793718073,0.7793798281054116,graveyard,FALSE,ok — matches predicted
+101,8/4/2025,graveyard,-0.008999306,0,0.47450319829515963,0.534481711,graveyard,FALSE,ok — matches predicted
+101,8/5/2025,graveyard,-0.008629795,0,0.22451688769182837,0.7844999293412115,graveyard,FALSE,ok — matches predicted
+101,8/6/2025,late,-0.008265707,0,0.7244838911619871,0.28444790784560486,late,FALSE,ok — matches predicted
+101,8/7/2025,late,-0.0079087,0,0.7244821001687756,0.28444179994752605,late,FALSE,ok — matches predicted
+101,8/8/2025,graveyard,0.26012733907369856,0,0.1496706841484881,0.5896113494510611,graveyard,FALSE,ok — matches predicted
+101,8/9/2025,late,0.2604803924734328,0,0.5496500447296708,0.18956764044496727,late,FALSE,ok — matches predicted
+101,8/10/2025,graveyard,0.2608447769243965,0,0.14966899486914248,0.5896058613653145,graveyard,FALSE,ok — matches predicted
+101,8/11/2025,late,0.3305870278074517,0,0.32478766525389735,0.34470774452308883,graveyard,FALSE,expected alternative (prob 0.32)
+101,8/12/2025,graveyard,0.33095653823665916,0,0.074801355,0.5947259625998749,graveyard,FALSE,ok — matches predicted
+101,8/13/2025,late,0.33132062658337424,0,0.5747683580911167,0.094673941,late,FALSE,ok — matches predicted
+101,8/14/2025,late,0.33167763362203156,0,0.5747665670668826,0.094667833,late,FALSE,ok — matches predicted
+101,8/15/2025,morning,0.5997136725969809,0,-4.48E-05,0.399837383,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/16/2025,morning,0.6000667260036984,0,0.39993451153616844,-0.000206326,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/17/2025,morning,0.6004311104559155,0,-4.65E-05,0.3998318946295041,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/18/2025,morning,0.6701733613343785,0,0.17507213192035675,0.1549337777901506,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/19/2025,morning,0.6705428716829409,0,-0.074914179,0.40495199587124003,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/20/2025,morning,0.6709069599468103,0,0.42505282468093325,-0.095100026,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/21/2025,morning,0.6712639669098706,0,0.4250510336094042,-0.095106134,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/22/2025,morning,0.9393000058025217,0,-0.149760382,0.21006341598586992,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/23/2025,morning,0.9396530591350161,0,0.2502189780892877,-0.189980293,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/24/2025,morning,0.940017444,0,-0.149762072,0.21005792789374508,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/25/2025,morning,1.0097596943403468,0,0.025356598538785136,-0.034840189,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/26/2025,morning,1.010129204692469,0,-0.224629712,0.21517802913562156,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/27/2025,morning,1.0104932929525028,0,0.2753372913399526,-0.284873992,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/28/2025,morning,1.0108502999083315,0,0.2753355003030037,-0.2848801,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/29/2025,morning,1.2788863388080622,0,-0.299475916,0.020289449,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/30/2025,morning,1.2792393921373633,0,0.1005034448250392,-0.37975426,morning,FALSE,shift change confirmed to morning (run 17 days)
+101,8/31/2025,morning,1.2796037765187838,0,-0.299477605,0.020283961,morning,FALSE,shift change confirmed to morning (run 17 days)
+102,8/1/2025,late,0.039983670366075294,0,0.879217769,0.080105742,late,FALSE,shift change confirmed to late (run 3 days)
+102,8/2/2025,late,0.039983668,0,0.47907934440217914,0.48008063259652234,graveyard,FALSE,shift change confirmed to late (run 3 days)
+102,8/3/2025,late,0.23998381908281358,0,0.6791170987313191,0.080108303,late,FALSE,shift change confirmed to late (run 3 days)
+102,8/4/2025,graveyard,0.029986959362007445,0,0.3091722389877759,0.6600090543173465,graveyard,FALSE,ok — matches predicted
+102,8/5/2025,late,0.029986822232111132,0,0.559219847,0.41003357494286247,late,FALSE,ok — matches predicted
+102,8/6/2025,late,0.029986611297663484,0,0.5591972019442922,0.4100339923623731,late,FALSE,ok — matches predicted
+102,8/7/2025,late,0.029986440001702107,0,0.8092371000554015,0.1600585999824554,late,FALSE,ok — matches predicted
+102,8/8/2025,late,0.019990434,0,0.8394036353623112,0.14003670895345763,late,FALSE,ok — matches predicted
+102,8/9/2025,graveyard,0.019990431,0,0.43926521116024414,0.540011599,graveyard,FALSE,ok — matches predicted
+102,8/10/2025,morning,0.219990582,0,0.6393029655100178,0.14003927006975317,late,TRUE,potential anomaly — sudden shift
+102,8/11/2025,graveyard,0.009993723,0,0.2693581057780555,0.7199400209437102,graveyard,FALSE,ok — matches predicted
+102,8/12/2025,graveyard,0.009993586,0,0.5194057141905601,0.4699645415675497,late,FALSE,expected alternative (prob 0.47)
+102,8/13/2025,late,0.009993375,0,0.5193830687510353,0.4699649589843813,late,FALSE,ok — matches predicted
+102,8/14/2025,graveyard,0.009993203,0,0.7694229668777475,0.219989567,late,TRUE,potential anomaly — sudden shift
+102,8/15/2025,late,-2.80E-06,0,0.7995895021994255,0.19996767557370979,late,FALSE,ok — matches predicted
+102,8/16/2025,graveyard,-2.81E-06,0,0.3994510780077472,0.5999425658511806,graveyard,FALSE,ok — matches predicted
+102,8/17/2025,late,0.19999734572911654,0,0.5994888323621244,0.19997023669037725,late,FALSE,ok — matches predicted
+102,8/18/2025,graveyard,-0.009999514,0,0.229543973,0.7798709875646103,graveyard,FALSE,ok — matches predicted
+102,8/19/2025,late,-0.009999651,0,0.47959158106165756,0.529895508,graveyard,FALSE,expected alternative (prob 0.48)
+102,8/20/2025,graveyard,-0.009999862,0,0.47956893562468744,0.5298959256119505,graveyard,FALSE,ok — matches predicted
+102,8/21/2025,late,-0.010000033,0,0.7296088337468407,0.2799205332313259,late,FALSE,ok — matches predicted
+102,8/22/2025,graveyard,-0.01999604,0,0.7597753690627493,0.2598986422054902,late,FALSE,expected alternative (prob 0.26)
+102,8/23/2025,graveyard,-0.019996042,0,0.3596369448617285,0.6598735324880001,graveyard,FALSE,ok — matches predicted
+102,8/24/2025,graveyard,0.18000410899012906,0,0.5596746992048013,0.259901203,late,FALSE,expected alternative (prob 0.26)
+102,8/25/2025,late,-0.029992751,0,0.1897298394714645,0.8398019542053902,graveyard,TRUE,potential anomaly — sudden shift
+102,8/26/2025,graveyard,-0.029992888,0,0.4397774478801777,0.5898264748315996,graveyard,FALSE,ok — matches predicted
+102,8/27/2025,graveyard,-0.029993099,0,0.43975480243369386,0.5898268922516579,graveyard,FALSE,ok — matches predicted
+102,8/28/2025,late,-0.02999327,0,0.6897947005483176,0.33985149987217117,late,FALSE,shift change confirmed to late (run 4 days)
+102,8/29/2025,late,-0.039989276,0,0.7199612358548075,0.31982960884774864,late,FALSE,shift change confirmed to late (run 4 days)
+102,8/30/2025,late,-0.039989279,0,0.31982281165231946,0.7198044991288912,graveyard,FALSE,shift change confirmed to late (run 4 days)
+102,8/31/2025,late,0.1600108722056906,0,0.5198605659960038,0.31983216996916114,late,FALSE,shift change confirmed to late (run 4 days)
+103,8/1/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/2/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/3/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/4/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/5/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/6/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/7/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/8/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/9/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/10/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/11/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/12/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/13/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/14/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/15/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/16/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/17/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/18/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/19/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/20/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/21/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/22/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/23/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/24/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/25/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/26/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/27/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/28/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/29/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/30/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+103,8/31/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+104,8/1/2025,graveyard,0,0,0.17890786408218384,0.8203250523685199,graveyard,FALSE,shift change confirmed to graveyard (run 4 days)
+104,8/2/2025,graveyard,0,0,0.37742305762042894,0.6217831157232425,graveyard,FALSE,shift change confirmed to graveyard (run 4 days)
+104,8/3/2025,graveyard,0,0,0.17949919787283986,0.8197446287588791,graveyard,FALSE,shift change confirmed to graveyard (run 4 days)
+104,8/4/2025,graveyard,0,0,0.085503905,0.913852613,graveyard,FALSE,shift change confirmed to graveyard (run 4 days)
+104,8/5/2025,late,0,0,0.5813389141927146,0.41794433084440674,late,FALSE,ok — matches predicted
+104,8/6/2025,late,0,0,0.5816339610407824,0.4176544590909471,late,FALSE,ok — matches predicted
+104,8/7/2025,graveyard,0,0,-0.1613781,1.1607893,graveyard,FALSE,ok — matches predicted
+104,8/8/2025,graveyard,0,0,0.28973279741120045,0.7097962190417789,graveyard,FALSE,ok — matches predicted
+104,8/9/2025,graveyard,0,0,0.4882479909455027,0.5112542823954528,graveyard,FALSE,ok — matches predicted
+104,8/10/2025,graveyard,0,0,0.2903241311837239,0.709215795,graveyard,FALSE,ok — matches predicted
+104,8/11/2025,late,0,0,0.19632883850810273,0.8033237798886852,graveyard,TRUE,potential anomaly — sudden shift
+104,8/12/2025,late,0,0,0.692163847,0.3074154975150655,late,FALSE,ok — matches predicted
+104,8/13/2025,graveyard,0,0,0.6924588943091371,0.30712562576070035,late,FALSE,expected alternative (prob 0.31)
+104,8/14/2025,graveyard,0,0,-0.050553167,1.0502604666762667,graveyard,FALSE,ok — matches predicted
+104,8/15/2025,late,0,0,0.40055773064974565,0.5992673857143849,graveyard,FALSE,shift change confirmed to late (run 3 days)
+104,8/16/2025,late,0,0,0.5990729241706751,0.4007254490677174,late,FALSE,shift change confirmed to late (run 3 days)
+104,8/17/2025,late,0,0,0.4011490644016188,0.5986869621045945,graveyard,FALSE,shift change confirmed to late (run 3 days)
+104,8/18/2025,graveyard,0,0,0.3071537717156123,0.6927949465633355,graveyard,FALSE,ok — matches predicted
+104,8/19/2025,late,0,0,0.802988781,0.19688666419264467,late,FALSE,ok — matches predicted
+104,8/20/2025,late,0,0,0.8032838275029746,0.19659679243760497,late,FALSE,ok — matches predicted
+104,8/21/2025,graveyard,0,0,0.060271766,0.9397316333508525,graveyard,FALSE,ok — matches predicted
+104,8/22/2025,graveyard,0,0,0.5113826638201203,0.48873855238738495,late,FALSE,expected alternative (prob 0.49)
+104,8/23/2025,late,0,0,0.7098978573249695,0.29019661573991207,late,FALSE,ok — matches predicted
+104,8/24/2025,graveyard,0,0,0.5119739975373188,0.48815812877331644,late,FALSE,shift change confirmed to graveyard (run 3 days)
+104,8/25/2025,graveyard,0,0,0.4179787048387891,0.5822661132329994,graveyard,FALSE,shift change confirmed to graveyard (run 3 days)
+104,8/26/2025,graveyard,0,0,0.9138137137840225,0.086357831,late,FALSE,shift change confirmed to graveyard (run 3 days)
+104,8/27/2025,late,0,0,0.9141087605998303,0.086067959,late,FALSE,ok — matches predicted
+104,8/28/2025,graveyard,0,0,0.1710966995315567,0.8292028000163988,graveyard,FALSE,ok — matches predicted
+104,8/29/2025,late,0,0,0.6222075969134602,0.37820971905194184,late,FALSE,shift change confirmed to late (run 3 days)
+104,8/30/2025,late,0,0,0.8207227904194431,0.1796677824056698,late,FALSE,shift change confirmed to late (run 3 days)
+104,8/31/2025,late,0,0,0.6227989306375974,0.3776292954402392,late,FALSE,shift change confirmed to late (run 3 days)
+105,8/1/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/2/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/3/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/4/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/5/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/6/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/7/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/8/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/9/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/10/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/11/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/12/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/13/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/14/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/15/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/16/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/17/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/18/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/19/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/20/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/21/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/22/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/23/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/24/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/25/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/26/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/27/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/28/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/29/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/30/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+105,8/31/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/1/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/2/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/3/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/4/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/5/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/6/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/7/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/8/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/9/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/10/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/11/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/12/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/13/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/14/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/15/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/16/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/17/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/18/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/19/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/20/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/21/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/22/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/23/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/24/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/25/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/26/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/27/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/28/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/29/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/30/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+106,8/31/2025,morning,1,0,0,0,morning,FALSE,shift change confirmed to morning (run 31 days)
+107,8/1/2025,graveyard,-0.139806621,0,0.080023788,1.059199710674445,graveyard,FALSE,ok — matches predicted
+107,8/2/2025,late,-0.13980246,0,0.4800338246922832,0.6586576415084121,graveyard,FALSE,expected alternative (prob 0.48)
+107,8/3/2025,graveyard,0.060181626,0,0.080021739,0.859004926,graveyard,FALSE,ok — matches predicted
+107,8/4/2025,late,-0.104842386,0,0.41000594221148107,0.6939777012676891,graveyard,FALSE,expected alternative (prob 0.41)
+107,8/5/2025,late,0.14513922777035776,0,0.6600047272751681,0.19329678683232637,late,FALSE,ok — matches predicted
+107,8/6/2025,graveyard,-0.104835786,0,0.6600038988214059,0.44371243341394784,late,FALSE,expected alternative (prob 0.44)
+107,8/7/2025,late,-0.1048325,0,0.9100010799956695,0.19339620000546232,late,FALSE,ok — matches predicted
+107,8/8/2025,graveyard,-0.069873588,0,0.14000212089764358,0.9297445106796357,graveyard,FALSE,shift change confirmed to graveyard (run 4 days)
+107,8/9/2025,graveyard,-0.069869427,0,0.5400121580170192,0.5292024415118894,late,FALSE,shift change confirmed to graveyard (run 4 days)
+107,8/10/2025,graveyard,0.13011465872336206,0,0.14000007274967347,0.7295497263106949,graveyard,FALSE,shift change confirmed to graveyard (run 4 days)
+107,8/11/2025,graveyard,-0.034909353,0,0.4699842755322902,0.5645225012629199,graveyard,FALSE,shift change confirmed to graveyard (run 4 days)
+107,8/12/2025,late,0.21507226093895987,0,0.7199830605968375,0.063841587,late,FALSE,shift change confirmed to late (run 3 days)
+107,8/13/2025,late,-0.034902752,0,0.7199822321442827,0.3142572333975006,late,FALSE,shift change confirmed to late (run 3 days)
+107,8/14/2025,late,-0.034899467,0,0.9699794133186397,0.063941,late,FALSE,shift change confirmed to late (run 3 days)
+107,8/15/2025,graveyard,5.944534797862333e-05,0,0.19998045422245964,0.8002893106567694,graveyard,FALSE,ok — matches predicted
+107,8/16/2025,graveyard,6.360642760709634e-05,0,0.5999904913434471,0.39974724148754015,late,FALSE,expected alternative (prob 0.40)
+107,8/17/2025,graveyard,0.20004769232268493,0,0.1999784060769425,0.600094526,graveyard,FALSE,ok — matches predicted
+107,8/18/2025,late,0.035023681,0,0.5299626088638112,0.4350673012352094,late,FALSE,shift change confirmed to late (run 4 days)
+107,8/19/2025,late,0.2850052947074765,0,0.7799613939277734,-0.065613613,late,FALSE,shift change confirmed to late (run 4 days)
+107,8/20/2025,late,0.035030281434915655,0,0.7799605654786692,0.184802033,late,FALSE,shift change confirmed to late (run 4 days)
+107,8/21/2025,late,0.035033567,0,1.029957746653758,-0.0655142,late,FALSE,shift change confirmed to late (run 4 days)
+107,8/22/2025,graveyard,0.06999248,0,0.25995878755706553,0.6708341106328936,graveyard,FALSE,ok — matches predicted
+107,8/23/2025,late,0.069996642,0,0.6599688246779398,0.2702920414648988,late,FALSE,ok — matches predicted
+107,8/24/2025,late,0.2699807287084284,0,0.2599567394111142,0.4706393262669169,graveyard,FALSE,expected alternative (prob 0.26)
+107,8/25/2025,graveyard,0.10495671776519189,0,0.5899409421994039,0.30561210121649734,late,FALSE,expected alternative (prob 0.31)
+107,8/26/2025,morning,0.35493833264711455,0,0.8399397272625386,-0.195068813,late,FALSE,expected alternative (prob 0.35)
+107,8/27/2025,late,0.10496332010969814,0,0.8399388988124494,0.055346833,late,FALSE,ok — matches predicted
+107,8/28/2025,late,0.10496660659115828,0,1.0899360799870899,-0.1949694,late,FALSE,ok — matches predicted
+107,8/29/2025,late,0.13992551952290458,0,0.31993712089152687,0.5413789106181752,graveyard,FALSE,expected alternative (prob 0.32)
+107,8/30/2025,late,0.13992968139305662,0,0.7199471580129064,0.14083684145153727,late,FALSE,ok — matches predicted
+107,8/31/2025,morning,0.3399137681091902,0,0.3199350727454264,0.3411841262542875,graveyard,FALSE,expected alternative (prob 0.34)
+108,8/1/2025,graveyard,0,0,0.47952588417079767,0.5196937215376363,graveyard,FALSE,ok — matches predicted
+108,8/2/2025,late,0,0,0.27952977142568786,0.7196899552828686,graveyard,FALSE,expected alternative (prob 0.28)
+108,8/3/2025,graveyard,0,0,0.079533676,0.9196863445679154,graveyard,FALSE,ok — matches predicted
+108,8/4/2025,graveyard,0,0,0.30961717527090116,0.689699507,graveyard,FALSE,ok — matches predicted
+108,8/5/2025,graveyard,0,0,0.30961649678821584,0.6897005123599523,graveyard,FALSE,ok — matches predicted
+108,8/6/2025,graveyard,0,0,0.5596040968479334,0.4397125591910588,late,FALSE,expected alternative (prob 0.44)
+108,8/7/2025,late,0,0,0.5596033,0.43971339996258024,late,FALSE,ok — matches predicted
+108,8/8/2025,late,0,0,0.43973601749963526,0.5597757214933953,graveyard,FALSE,expected alternative (prob 0.44)
+108,8/9/2025,graveyard,0,0,0.23973990474931434,0.7597719552324236,graveyard,FALSE,ok — matches predicted
+108,8/10/2025,graveyard,0,0,0.039743808824761695,0.9597683445184305,graveyard,FALSE,ok — matches predicted
+108,8/11/2025,late,0,0,0.26982730856825854,0.7297815069568003,graveyard,FALSE,expected alternative (prob 0.27)
+108,8/12/2025,graveyard,0,0,0.26982663007079516,0.7297825123175414,graveyard,FALSE,ok — matches predicted
+108,8/13/2025,late,0,0,0.5198142301127379,0.47979455915955393,late,FALSE,ok — matches predicted
+108,8/14/2025,graveyard,0,0,0.5198134332501638,0.4797953999417678,late,FALSE,expected alternative (prob 0.48)
+108,8/15/2025,late,0,0,0.3999461507358011,0.5998577214852203,graveyard,FALSE,expected alternative (prob 0.40)
+108,8/16/2025,graveyard,0,0,0.19995003797165511,0.7998539552357964,graveyard,FALSE,ok — matches predicted
+108,8/17/2025,graveyard,0,0,-4.61E-05,0.9998503445341067,graveyard,FALSE,ok — matches predicted
+108,8/18/2025,graveyard,0,0,0.23003744177977725,0.7698635069870817,graveyard,FALSE,ok — matches predicted
+108,8/19/2025,graveyard,0,0,0.23003676328648037,0.7698645123690439,graveyard,FALSE,ok — matches predicted
+108,8/20/2025,graveyard,0,0,0.48002436333543885,0.5198765592277729,graveyard,FALSE,ok — matches predicted
+108,8/21/2025,late,0,0,0.48002356646975597,0.5198774000262856,graveyard,FALSE,expected alternative (prob 0.48)
+108,8/22/2025,graveyard,0,0,0.36015628394829186,0.6399397215872941,graveyard,FALSE,ok — matches predicted
+108,8/23/2025,graveyard,0,0,0.16016017118362058,0.8399359553504998,graveyard,FALSE,ok — matches predicted
+108,8/24/2025,graveyard,0,0,-0.039835925,1.0399323446543496,graveyard,FALSE,ok — matches predicted
+108,8/25/2025,graveyard,0,0,0.19024757497594408,0.8099455071082393,graveyard,FALSE,ok — matches predicted
+108,8/26/2025,late,0,0,0.19024689647225865,0.8099465124854964,graveyard,TRUE,potential anomaly — sudden shift
+108,8/27/2025,late,0,0,0.44023449651301155,0.5599585593413243,graveyard,FALSE,expected alternative (prob 0.44)
+108,8/28/2025,graveyard,0,0,0.4402336996448573,0.5599594001333186,graveyard,FALSE,ok — matches predicted
+108,8/29/2025,graveyard,0,0,0.32036641712716657,0.6800217216831153,graveyard,FALSE,ok — matches predicted
+108,8/30/2025,graveyard,0,0,0.12037030436028277,0.8800179554404611,graveyard,FALSE,ok — matches predicted
+108,8/31/2025,graveyard,0,0,-0.079625792,1.0800143447411867,graveyard,FALSE,ok — matches predicted
+109,8/1/2025,late,0,0,0.460838814,0.5382506803109295,graveyard,FALSE,shift change confirmed to late (run 3 days)
+109,8/2/2025,late,0,0,0.6602247005059734,0.3388625483190716,late,FALSE,shift change confirmed to late (run 3 days)
+109,8/3/2025,late,0,0,0.8596095451672124,0.13947412116764324,late,FALSE,shift change confirmed to late (run 3 days)
+109,8/4/2025,graveyard,0,0,0.2964715042202375,0.7027358490771973,graveyard,FALSE,ok — matches predicted
+109,8/5/2025,graveyard,0,0,0.7949216476827595,0.20427699507497607,late,TRUE,potential anomaly — sudden shift
+109,8/6/2025,late,0,0,0.7949215689381184,0.204278236,late,FALSE,ok — matches predicted
+109,8/7/2025,late,0,0,0.5456953200222695,0.4535080699674162,late,FALSE,ok — matches predicted
+109,8/8/2025,graveyard,0,0,0.4312411802181473,0.5681931802619565,graveyard,FALSE,ok — matches predicted
+109,8/9/2025,late,0,0,0.6306270672064745,0.3688050482582103,late,FALSE,ok — matches predicted
+109,8/10/2025,graveyard,0,0,0.8300119118726795,0.1694166210982538,late,TRUE,potential anomaly — sudden shift
+109,8/11/2025,late,0,0,0.2668738709324139,0.7326783490031317,graveyard,FALSE,expected alternative (prob 0.27)
+109,8/12/2025,late,0,0,0.7653240143998519,0.23421949497943728,late,FALSE,ok — matches predicted
+109,8/13/2025,late,0,0,0.7653239356637835,0.23422073588966638,late,FALSE,ok — matches predicted
+109,8/14/2025,graveyard,0,0,0.5160976867566397,0.48345056985901225,late,FALSE,shift change confirmed to graveyard (run 3 days)
+109,8/15/2025,graveyard,0,0,0.4016435469625665,0.5981356801557718,graveyard,FALSE,shift change confirmed to graveyard (run 3 days)
+109,8/16/2025,graveyard,0,0,0.6010294339584932,0.39874754815108265,late,FALSE,shift change confirmed to graveyard (run 3 days)
+109,8/17/2025,late,0,0,0.8004142786321844,0.1993591209907562,late,FALSE,ok — matches predicted
+109,8/18/2025,graveyard,0,0,0.23727623769683925,0.7626208488884256,graveyard,FALSE,ok — matches predicted
+109,8/19/2025,late,0,0,0.7357263811700319,0.26416199487551445,late,FALSE,ok — matches predicted
+109,8/20/2025,graveyard,0,0,0.7357263024405591,0.2641632357874708,late,FALSE,expected alternative (prob 0.26)
+109,8/21/2025,late,0,0,0.4865000535365496,0.5133930697503756,graveyard,FALSE,expected alternative (prob 0.49)
+109,8/22/2025,graveyard,0,0,0.37204591374996837,0.6280781800501062,graveyard,FALSE,ok — matches predicted
+109,8/23/2025,late,0,0,0.5714318007505728,0.4286900480562728,late,FALSE,ok — matches predicted
+109,8/24/2025,late,0,0,0.7708166454340344,0.22930162092113152,late,FALSE,ok — matches predicted
+109,8/25/2025,graveyard,0,0,0.20767860450522602,0.7925633488336497,graveyard,FALSE,ok — matches predicted
+109,8/26/2025,late,0,0,0.7061287479835446,0.2941044948284656,late,FALSE,ok — matches predicted
+109,8/27/2025,late,0,0,0.7061286692582529,0.29410573575607596,late,FALSE,ok — matches predicted
+109,8/28/2025,graveyard,0,0,0.4569024203583231,0.5433355697395577,graveyard,FALSE,ok — matches predicted
+109,8/29/2025,late,0,0,0.3424482805730903,0.6580206800487992,graveyard,FALSE,expected alternative (prob 0.34)
+109,8/30/2025,graveyard,0,0,0.541834168,0.4586325480561802,late,FALSE,expected alternative (prob 0.46)
+109,8/31/2025,late,0,0,0.7412190122571889,0.25924412091145327,late,FALSE,ok — matches predicted
+110,8/1/2025,late,0,0,1.0582202083882317,-0.058972052,late,FALSE,ok — matches predicted
+110,8/2/2025,graveyard,0,0,0.8586985768946432,0.14050798196120484,late,TRUE,potential anomaly — sudden shift
+110,8/3/2025,late,0,0,0.8586511741912316,0.140557094,late,FALSE,shift change confirmed to late (run 7 days)
+110,8/4/2025,late,0,0,0.44497260668861877,0.5542445487062242,graveyard,FALSE,shift change confirmed to late (run 7 days)
+110,8/5/2025,late,0,0,0.9436267684199695,0.055698711414354174,late,FALSE,shift change confirmed to late (run 7 days)
+110,8/6/2025,late,0,0,0.9435849653807664,0.055742616,late,FALSE,shift change confirmed to late (run 7 days)
+110,8/7/2025,late,0,0,0.6942076,0.30506590001239237,late,FALSE,shift change confirmed to late (run 7 days)
+110,8/8/2025,late,0,0,0.9289575083382275,0.070559215,late,FALSE,shift change confirmed to late (run 7 days)
+110,8/9/2025,late,0,0,0.7294358768285198,0.270039249,late,FALSE,shift change confirmed to late (run 7 days)
+110,8/10/2025,graveyard,0,0,0.729388474,0.27008836076060494,late,FALSE,expected alternative (prob 0.27)
+110,8/11/2025,graveyard,0,0,0.3157099065991076,0.6837758153936684,graveyard,FALSE,ok — matches predicted
+110,8/12/2025,late,0,0,0.814364068,0.18522997810389807,late,FALSE,ok — matches predicted
+110,8/13/2025,late,0,0,0.814322265,0.18527388254634258,late,FALSE,ok — matches predicted
+110,8/14/2025,late,0,0,0.5649448998468506,0.43459716670544446,late,FALSE,ok — matches predicted
+110,8/15/2025,late,0,0,0.7996948082156661,0.2000904813877397,late,FALSE,ok — matches predicted
+110,8/16/2025,late,0,0,0.6001731767076539,0.3995705153410477,late,FALSE,ok — matches predicted
+110,8/17/2025,late,0,0,0.600125774,0.3996196274579181,late,FALSE,ok — matches predicted
+110,8/18/2025,graveyard,0,0,0.1864472064671268,0.8133070820905735,graveyard,FALSE,ok — matches predicted
+110,8/19/2025,late,0,0,0.6851013681826917,0.314761245,late,FALSE,ok — matches predicted
+110,8/20/2025,graveyard,0,0,0.6850595651359637,0.3148051492420918,late,FALSE,shift change confirmed to graveyard (run 4 days)
+110,8/21/2025,graveyard,0,0,0.43568219970934846,0.5641284334008783,graveyard,FALSE,shift change confirmed to graveyard (run 4 days)
+110,8/22/2025,graveyard,0,0,0.6704321080794858,0.3296217480786438,late,FALSE,shift change confirmed to graveyard (run 4 days)
+110,8/23/2025,graveyard,0,0,0.47091047656897533,0.5291017820307338,graveyard,FALSE,shift change confirmed to graveyard (run 4 days)
+110,8/24/2025,late,0,0,0.4708630738439813,0.5291508941437357,graveyard,FALSE,expected alternative (prob 0.47)
+110,8/25/2025,graveyard,0,0,0.057184506327621454,0.9428383487761177,graveyard,FALSE,ok — matches predicted
+110,8/26/2025,graveyard,0,0,0.5558386680499191,0.44429251148354876,late,FALSE,expected alternative (prob 0.44)
+110,8/27/2025,late,0,0,0.5557968650071008,0.4443364159231292,late,FALSE,ok — matches predicted
+110,8/28/2025,graveyard,0,0,0.30641949958587555,0.6936597000809275,graveyard,FALSE,ok — matches predicted
+110,8/29/2025,late,0,0,0.5411694079573515,0.4591530147606073,late,FALSE,ok — matches predicted
+110,8/30/2025,late,0,0,0.3416477764472344,0.6586330487135774,graveyard,FALSE,expected alternative (prob 0.34)
+110,8/31/2025,graveyard,0,0,0.3416003737272627,0.6586821608273485,graveyard,FALSE,ok — matches predicted

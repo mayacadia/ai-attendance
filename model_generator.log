@@ -1,0 +1,878 @@
+2025-08-13 13:48:32,140 INFO: Company ABC: 341 rows, 69 unique attendance times.
+2025-08-13 13:48:32,215 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:32,315 DEBUG: Adding TBB (C:\Users\gamer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\prophet\stan_model\cmdstan-2.33.1\stan\lib\stan_math\lib\tbb) to PATH
+2025-08-13 13:48:32,333 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:32,334 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:32,356 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\sq9lz0up.json
+2025-08-13 13:48:32,362 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\uo5_8mwl.json
+2025-08-13 13:48:32,367 DEBUG: idx 0
+2025-08-13 13:48:32,367 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:32,367 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=81967', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\sq9lz0up.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\uo5_8mwl.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modellar1g90x\\prophet_model-20250813134832.csv', 'method=optimize', 'algorithm=lbfgs', 'iter=10000']
+2025-08-13 13:48:32,367 INFO: Chain [1] start processing
+2025-08-13 13:48:32,434 INFO: Chain [1] done processing
+2025-08-13 13:48:32,501 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:32,563 DEBUG: TBB already found in load path
+2025-08-13 13:48:32,566 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:32,567 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:32,573 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\h6nt6yym.json
+2025-08-13 13:48:32,578 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\thm308xt.json
+2025-08-13 13:48:32,579 DEBUG: idx 0
+2025-08-13 13:48:32,579 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:32,579 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=95374', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\h6nt6yym.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\thm308xt.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelsyguq6h4\\prophet_model-20250813134832.csv', 'method=optimize', 'algorithm=lbfgs', 'iter=10000']
+2025-08-13 13:48:32,579 INFO: Chain [1] start processing
+2025-08-13 13:48:32,620 INFO: Chain [1] done processing
+2025-08-13 13:48:32,655 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:32,714 DEBUG: TBB already found in load path
+2025-08-13 13:48:32,717 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:32,717 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:32,724 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\k5k7aay9.json
+2025-08-13 13:48:32,729 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\6u9qw7du.json
+2025-08-13 13:48:32,730 DEBUG: idx 0
+2025-08-13 13:48:32,730 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:32,730 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=37611', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\k5k7aay9.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\6u9qw7du.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelm0p46a3q\\prophet_model-20250813134832.csv', 'method=optimize', 'algorithm=lbfgs', 'iter=10000']
+2025-08-13 13:48:32,731 INFO: Chain [1] start processing
+2025-08-13 13:48:32,773 INFO: Chain [1] done processing
+2025-08-13 13:48:32,811 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:32,869 DEBUG: TBB already found in load path
+2025-08-13 13:48:32,872 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:32,873 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:32,879 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\l0tjxfvg.json
+2025-08-13 13:48:32,884 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\oxc1a6cy.json
+2025-08-13 13:48:32,885 DEBUG: idx 0
+2025-08-13 13:48:32,886 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:32,886 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=76246', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\l0tjxfvg.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\oxc1a6cy.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelw6l8ybtt\\prophet_model-20250813134832.csv', 'method=optimize', 'algorithm=lbfgs', 'iter=10000']
+2025-08-13 13:48:32,886 INFO: Chain [1] start processing
+2025-08-13 13:48:32,922 INFO: Chain [1] done processing
+2025-08-13 13:48:32,962 INFO: Saved model for Company ABC to company_models\prophet_company_ABC.pkl | Best params: {'seasonality_mode': 'multiplicative', 'changepoint_prior_scale': 0.05} | MAPE: 0.14
+2025-08-13 13:48:32,997 INFO: Company ABC forecast yhat values: [997.3959195121353, 998.1884290805224, 968.4194402461706, 980.2146736463482, 967.0682771305576, 977.7888736076195, 978.7467560629534, 954.0840821932297, 954.5718413407096, 925.8380618534666, 936.8424571717587, 924.0057899442278, 933.9705060181848, 934.6028544049476, 910.7734685019113, 910.956238691284, 883.2574041598422, 893.4707296459313, 880.9435450185767, 890.152137569721, 890.4589523300701, 867.4628551059886, 867.3406370834367, 840.6767484916575, 850.0990051601241, 837.8813039548427, 846.3337735529947, 846.3150550608624, 824.1522463394368, 823.7250397893524, 798.0960964282473, 806.7272835042983, 794.8190648572819, 802.5154108753638, 802.1711585790895, 780.8416380044384, 780.1094427270667, 755.5154444228181, 763.3555618485398, 751.7568257595859, 758.6970481977335, 758.027262097256, 737.5310296693979, 736.4938456648144, 712.9347924173891, 719.9838401927416, 708.6945866619723, 714.8786855201557, 713.8833656154751, 694.2204213343965, 692.8782486025509, 670.35414041196, 676.6121185369792, 665.6323475643138, 671.0603228424753, 669.7394691336928, 650.9098129993276, 649.2626515402817, 627.7734884065236, 633.2403968811618, 622.5701084666592]
+2025-08-13 13:48:33,493 INFO: Company DEF: 155 rows, 91 unique attendance times.
+2025-08-13 13:48:33,495 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:33,562 DEBUG: TBB already found in load path
+2025-08-13 13:48:33,565 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:33,565 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:33,572 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\4c24nokz.json
+2025-08-13 13:48:33,575 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\mcil2rop.json
+2025-08-13 13:48:33,577 DEBUG: idx 0
+2025-08-13 13:48:33,577 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:33,577 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=47414', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\4c24nokz.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\mcil2rop.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelznugzn4t\\prophet_model-20250813134833.csv', 'method=optimize', 'algorithm=lbfgs', 'iter=10000']
+2025-08-13 13:48:33,577 INFO: Chain [1] start processing
+2025-08-13 13:48:33,628 INFO: Chain [1] done processing
+2025-08-13 13:48:33,663 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:33,720 DEBUG: TBB already found in load path
+2025-08-13 13:48:33,723 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:33,723 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:33,729 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\2_nm2nhz.json
+2025-08-13 13:48:33,733 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\088rj7cp.json
+2025-08-13 13:48:33,735 DEBUG: idx 0
+2025-08-13 13:48:33,735 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:33,735 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=60740', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\2_nm2nhz.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\088rj7cp.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model99jgbyk4\\prophet_model-20250813134833.csv', 'method=optimize', 'algorithm=lbfgs', 'iter=10000']
+2025-08-13 13:48:33,735 INFO: Chain [1] start processing
+2025-08-13 13:48:33,772 INFO: Chain [1] done processing
+2025-08-13 13:48:33,804 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:33,864 DEBUG: TBB already found in load path
+2025-08-13 13:48:33,867 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:33,867 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:33,874 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\k7100_5u.json
+2025-08-13 13:48:33,877 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\tkr9i9x4.json
+2025-08-13 13:48:33,878 DEBUG: idx 0
+2025-08-13 13:48:33,878 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:33,878 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=21893', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\k7100_5u.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\tkr9i9x4.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelok9tleu6\\prophet_model-20250813134833.csv', 'method=optimize', 'algorithm=lbfgs', 'iter=10000']
+2025-08-13 13:48:33,878 INFO: Chain [1] start processing
+2025-08-13 13:48:33,916 INFO: Chain [1] done processing
+2025-08-13 13:48:33,953 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:34,020 DEBUG: TBB already found in load path
+2025-08-13 13:48:34,023 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:34,024 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:34,033 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\792fgd_0.json
+2025-08-13 13:48:34,035 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\eb98acc7.json
+2025-08-13 13:48:34,037 DEBUG: idx 0
+2025-08-13 13:48:34,037 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:34,037 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=12456', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\792fgd_0.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\eb98acc7.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model6pkirwaz\\prophet_model-20250813134834.csv', 'method=optimize', 'algorithm=lbfgs', 'iter=10000']
+2025-08-13 13:48:34,037 INFO: Chain [1] start processing
+2025-08-13 13:48:34,075 INFO: Chain [1] done processing
+2025-08-13 13:48:34,121 INFO: Saved model for Company DEF to company_models\prophet_company_DEF.pkl | Best params: {'seasonality_mode': 'additive', 'changepoint_prior_scale': 0.05} | MAPE: 0.18
+2025-08-13 13:48:34,150 INFO: Company DEF forecast yhat values: [907.30650922369, 945.104498423174, 916.6665988490505, 899.7855867398858, 912.0358757768025, 938.5500764149601, 927.1175287357956, 907.3674214972683, 945.1589994320088, 916.714688371622, 899.8272657881633, 912.071144595451, 938.5853448444966, 927.1527967059656, 907.4026890506608, 945.1942668868637, 916.7499555859073, 899.8625322896557, 912.106410310252, 938.6206102406072, 927.1880615922945, 907.4379534012138, 945.229530487317, 916.7852186387044, 899.8977954470466, 912.1416738076027, 938.6558738047875, 927.2233254582878, 907.473217540182, 945.2647950634588, 916.8204838068639, 899.9330607343263, 912.1769390950466, 938.6911390921194, 927.2585907457282, 907.5084828275579, 945.3000603508116, 916.8557490941876, 899.968326021699, 912.2122043822175, 938.7264043794514, 927.2938560330157, 907.5437481148166, 945.3353256381661, 916.891014381511, 900.0035913090624, 912.2474696696025, 938.7616696668423, 927.3291213203512, 907.5790134021925, 945.3705909254644, 916.9262796688348, 900.0388565964352, 912.2827349569293, 938.7969349541154, 927.3643866076866, 907.6142786895144, 945.405856212818, 916.9615449561329, 900.0741218837148, 912.3180002442557]
+2025-08-13 13:48:34,334 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:34,402 DEBUG: TBB already found in load path
+2025-08-13 13:48:34,404 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:34,405 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:34,411 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:34,413 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\qgjwej8l.json
+2025-08-13 13:48:34,415 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\ph0m3qib.json
+2025-08-13 13:48:34,416 DEBUG: idx 0
+2025-08-13 13:48:34,416 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:34,416 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=76362', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\qgjwej8l.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\ph0m3qib.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model3b0rx2sn\\prophet_model-20250813134834.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:34,416 INFO: Chain [1] start processing
+2025-08-13 13:48:34,501 INFO: Chain [1] done processing
+2025-08-13 13:48:34,534 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:34,594 DEBUG: TBB already found in load path
+2025-08-13 13:48:34,596 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:34,597 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:34,602 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:34,604 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\3ufury4k.json
+2025-08-13 13:48:34,605 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\yomkiqd6.json
+2025-08-13 13:48:34,606 DEBUG: idx 0
+2025-08-13 13:48:34,607 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:34,607 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=53402', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\3ufury4k.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\yomkiqd6.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model9zw2uty0\\prophet_model-20250813134834.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:34,607 INFO: Chain [1] start processing
+2025-08-13 13:48:34,876 INFO: Chain [1] done processing
+2025-08-13 13:48:34,906 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:34,965 DEBUG: TBB already found in load path
+2025-08-13 13:48:34,967 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:34,968 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:34,973 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:34,975 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\f0dqfkzt.json
+2025-08-13 13:48:34,976 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\hlj_yfat.json
+2025-08-13 13:48:34,977 DEBUG: idx 0
+2025-08-13 13:48:34,978 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:34,978 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=70779', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\f0dqfkzt.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\hlj_yfat.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelbewqnkqu\\prophet_model-20250813134834.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:34,978 INFO: Chain [1] start processing
+2025-08-13 13:48:35,136 INFO: Chain [1] done processing
+2025-08-13 13:48:35,166 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:35,224 DEBUG: TBB already found in load path
+2025-08-13 13:48:35,226 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:35,227 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:35,232 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:35,234 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\ykruyikp.json
+2025-08-13 13:48:35,236 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\9y_2yevo.json
+2025-08-13 13:48:35,238 DEBUG: idx 0
+2025-08-13 13:48:35,238 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:35,238 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=13823', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\ykruyikp.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\9y_2yevo.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelyqf6ggfa\\prophet_model-20250813134835.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:35,238 INFO: Chain [1] start processing
+2025-08-13 13:48:35,337 INFO: Chain [1] done processing
+2025-08-13 13:48:35,601 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:35,663 DEBUG: TBB already found in load path
+2025-08-13 13:48:35,666 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:35,667 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:35,672 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:35,674 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\ecmxgqlw.json
+2025-08-13 13:48:35,676 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\j13371fi.json
+2025-08-13 13:48:35,679 DEBUG: idx 0
+2025-08-13 13:48:35,679 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:35,679 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=67087', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\ecmxgqlw.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\j13371fi.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelu117anst\\prophet_model-20250813134835.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:35,679 INFO: Chain [1] start processing
+2025-08-13 13:48:35,745 INFO: Chain [1] done processing
+2025-08-13 13:48:35,780 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:35,840 DEBUG: TBB already found in load path
+2025-08-13 13:48:35,843 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:35,843 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:35,848 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:35,850 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\qhvzfzuz.json
+2025-08-13 13:48:35,851 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\fqf504xe.json
+2025-08-13 13:48:35,852 DEBUG: idx 0
+2025-08-13 13:48:35,853 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:35,853 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=16626', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\qhvzfzuz.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\fqf504xe.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelicsbukvb\\prophet_model-20250813134835.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:35,853 INFO: Chain [1] start processing
+2025-08-13 13:48:35,963 INFO: Chain [1] done processing
+2025-08-13 13:48:35,997 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:36,064 DEBUG: TBB already found in load path
+2025-08-13 13:48:36,066 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:36,067 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:36,072 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:36,074 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\m_r3buyl.json
+2025-08-13 13:48:36,076 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\sp7fck1t.json
+2025-08-13 13:48:36,078 DEBUG: idx 0
+2025-08-13 13:48:36,078 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:36,078 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=89586', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\m_r3buyl.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\sp7fck1t.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modeli7fs1t3_\\prophet_model-20250813134836.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:36,078 INFO: Chain [1] start processing
+2025-08-13 13:48:36,173 INFO: Chain [1] done processing
+2025-08-13 13:48:36,203 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:36,260 DEBUG: TBB already found in load path
+2025-08-13 13:48:36,263 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:36,263 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:36,268 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:36,270 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\yvmk0gkd.json
+2025-08-13 13:48:36,272 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\hchbmsem.json
+2025-08-13 13:48:36,274 DEBUG: idx 0
+2025-08-13 13:48:36,274 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:36,274 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=48314', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\yvmk0gkd.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\hchbmsem.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model26v9tp2x\\prophet_model-20250813134836.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:36,274 INFO: Chain [1] start processing
+2025-08-13 13:48:36,368 INFO: Chain [1] done processing
+2025-08-13 13:48:36,597 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:36,652 DEBUG: TBB already found in load path
+2025-08-13 13:48:36,655 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:36,655 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:36,661 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:36,663 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\r4x34b02.json
+2025-08-13 13:48:36,665 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\pwba1rlj.json
+2025-08-13 13:48:36,667 DEBUG: idx 0
+2025-08-13 13:48:36,667 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:36,667 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=31173', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\r4x34b02.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\pwba1rlj.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modeldh0zpudg\\prophet_model-20250813134836.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:36,667 INFO: Chain [1] start processing
+2025-08-13 13:48:36,751 INFO: Chain [1] done processing
+2025-08-13 13:48:36,784 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:36,841 DEBUG: TBB already found in load path
+2025-08-13 13:48:36,844 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:36,844 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:36,849 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:36,851 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\0lt6bmrg.json
+2025-08-13 13:48:36,852 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\mgfoyy44.json
+2025-08-13 13:48:36,854 DEBUG: idx 0
+2025-08-13 13:48:36,854 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:36,854 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=42183', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\0lt6bmrg.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\mgfoyy44.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modeledeea9km\\prophet_model-20250813134836.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:36,854 INFO: Chain [1] start processing
+2025-08-13 13:48:43,789 INFO: Chain [1] done processing
+2025-08-13 13:48:43,822 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:43,878 DEBUG: TBB already found in load path
+2025-08-13 13:48:43,880 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:43,881 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:43,886 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:43,888 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\do681l98.json
+2025-08-13 13:48:43,889 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\8jfs1zz7.json
+2025-08-13 13:48:43,890 DEBUG: idx 0
+2025-08-13 13:48:43,890 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:43,890 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=58664', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\do681l98.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\8jfs1zz7.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelx3suj6ev\\prophet_model-20250813134843.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:43,890 INFO: Chain [1] start processing
+2025-08-13 13:48:45,992 INFO: Chain [1] done processing
+2025-08-13 13:48:46,036 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:46,107 DEBUG: TBB already found in load path
+2025-08-13 13:48:46,110 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:46,110 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:46,117 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:46,119 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\gjm4yhdo.json
+2025-08-13 13:48:46,120 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\662lnah2.json
+2025-08-13 13:48:46,122 DEBUG: idx 0
+2025-08-13 13:48:46,122 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:46,122 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=37916', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\gjm4yhdo.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\662lnah2.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelstaj_01h\\prophet_model-20250813134846.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:46,122 INFO: Chain [1] start processing
+2025-08-13 13:48:46,202 INFO: Chain [1] done processing
+2025-08-13 13:48:46,454 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:46,508 DEBUG: TBB already found in load path
+2025-08-13 13:48:46,511 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:46,511 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:46,516 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:46,519 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\eacxcddd.json
+2025-08-13 13:48:46,520 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\satpch92.json
+2025-08-13 13:48:46,522 DEBUG: idx 0
+2025-08-13 13:48:46,523 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:46,523 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=53594', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\eacxcddd.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\satpch92.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelgy0a8qqp\\prophet_model-20250813134846.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:46,523 INFO: Chain [1] start processing
+2025-08-13 13:48:46,630 INFO: Chain [1] done processing
+2025-08-13 13:48:46,670 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:46,725 DEBUG: TBB already found in load path
+2025-08-13 13:48:46,727 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:46,728 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:46,733 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:46,735 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\cmhnobia.json
+2025-08-13 13:48:46,737 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\nrquxhjz.json
+2025-08-13 13:48:46,740 DEBUG: idx 0
+2025-08-13 13:48:46,740 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:46,740 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=85505', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\cmhnobia.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\nrquxhjz.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelt7d9ne5z\\prophet_model-20250813134846.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:46,740 INFO: Chain [1] start processing
+2025-08-13 13:48:54,760 INFO: Chain [1] done processing
+2025-08-13 13:48:54,798 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:54,864 DEBUG: TBB already found in load path
+2025-08-13 13:48:54,867 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:54,867 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:54,873 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:54,875 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\69upwi7x.json
+2025-08-13 13:48:54,876 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\bcpac6_g.json
+2025-08-13 13:48:54,878 DEBUG: idx 0
+2025-08-13 13:48:54,878 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:54,878 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=44057', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\69upwi7x.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\bcpac6_g.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelr4bnjjuu\\prophet_model-20250813134854.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:54,878 INFO: Chain [1] start processing
+2025-08-13 13:48:59,067 INFO: Chain [1] done processing
+2025-08-13 13:48:59,105 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:59,170 DEBUG: TBB already found in load path
+2025-08-13 13:48:59,173 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:59,174 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:59,179 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:59,181 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\l61vta3u.json
+2025-08-13 13:48:59,183 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\kjf0dgvt.json
+2025-08-13 13:48:59,184 DEBUG: idx 0
+2025-08-13 13:48:59,184 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:59,185 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=74992', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\l61vta3u.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\kjf0dgvt.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelgs9q_u_c\\prophet_model-20250813134859.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:59,185 INFO: Chain [1] start processing
+2025-08-13 13:48:59,282 INFO: Chain [1] done processing
+2025-08-13 13:48:59,551 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:59,613 DEBUG: TBB already found in load path
+2025-08-13 13:48:59,616 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:59,616 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:59,622 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:59,624 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\p7gextar.json
+2025-08-13 13:48:59,626 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\1559uijh.json
+2025-08-13 13:48:59,628 DEBUG: idx 0
+2025-08-13 13:48:59,628 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:59,628 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=54456', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\p7gextar.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\1559uijh.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelk2t28h7p\\prophet_model-20250813134859.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:59,628 INFO: Chain [1] start processing
+2025-08-13 13:48:59,794 INFO: Chain [1] done processing
+2025-08-13 13:48:59,831 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:48:59,900 DEBUG: TBB already found in load path
+2025-08-13 13:48:59,903 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:48:59,903 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:48:59,909 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:48:59,911 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\u2mwhdnr.json
+2025-08-13 13:48:59,913 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\8x4eelb9.json
+2025-08-13 13:48:59,915 DEBUG: idx 0
+2025-08-13 13:48:59,915 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:48:59,915 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=29693', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\u2mwhdnr.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\8x4eelb9.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modeloztot9ug\\prophet_model-20250813134859.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:48:59,915 INFO: Chain [1] start processing
+2025-08-13 13:49:08,024 INFO: Chain [1] done processing
+2025-08-13 13:49:08,107 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:08,172 DEBUG: TBB already found in load path
+2025-08-13 13:49:08,174 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:08,175 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:08,181 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:08,182 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\3kystydo.json
+2025-08-13 13:49:08,184 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\6lch7d83.json
+2025-08-13 13:49:08,186 DEBUG: idx 0
+2025-08-13 13:49:08,186 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:08,186 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=93582', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\3kystydo.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\6lch7d83.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelita34_2o\\prophet_model-20250813134908.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:08,186 INFO: Chain [1] start processing
+2025-08-13 13:49:12,694 INFO: Chain [1] done processing
+2025-08-13 13:49:12,733 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:12,796 DEBUG: TBB already found in load path
+2025-08-13 13:49:12,799 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:12,799 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:12,805 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:12,807 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\nc96_sb7.json
+2025-08-13 13:49:12,808 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\2ce83247.json
+2025-08-13 13:49:12,809 DEBUG: idx 0
+2025-08-13 13:49:12,809 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:12,809 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=60184', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\nc96_sb7.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\2ce83247.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelhbdlk0c6\\prophet_model-20250813134912.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:12,809 INFO: Chain [1] start processing
+2025-08-13 13:49:12,934 INFO: Chain [1] done processing
+2025-08-13 13:49:13,203 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:13,265 DEBUG: TBB already found in load path
+2025-08-13 13:49:13,268 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:13,269 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:13,274 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:13,276 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\aqk605q7.json
+2025-08-13 13:49:13,277 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\4bos2vb2.json
+2025-08-13 13:49:13,278 DEBUG: idx 0
+2025-08-13 13:49:13,279 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:13,279 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=12905', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\aqk605q7.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\4bos2vb2.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelzgv_cz37\\prophet_model-20250813134913.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:13,279 INFO: Chain [1] start processing
+2025-08-13 13:49:13,366 INFO: Chain [1] done processing
+2025-08-13 13:49:13,402 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:13,472 DEBUG: TBB already found in load path
+2025-08-13 13:49:13,475 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:13,475 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:13,481 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:13,483 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\y804pzc3.json
+2025-08-13 13:49:13,484 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\yompsn59.json
+2025-08-13 13:49:13,486 DEBUG: idx 0
+2025-08-13 13:49:13,486 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:13,486 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=47413', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\y804pzc3.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\yompsn59.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model_8lhkltr\\prophet_model-20250813134913.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:13,486 INFO: Chain [1] start processing
+2025-08-13 13:49:13,616 INFO: Chain [1] done processing
+2025-08-13 13:49:13,653 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:13,727 DEBUG: TBB already found in load path
+2025-08-13 13:49:13,731 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:13,732 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:13,738 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:13,740 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\17_u6sbp.json
+2025-08-13 13:49:13,742 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\ynhhraa9.json
+2025-08-13 13:49:13,743 DEBUG: idx 0
+2025-08-13 13:49:13,743 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:13,743 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=70292', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\17_u6sbp.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\ynhhraa9.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modeldi53dktf\\prophet_model-20250813134913.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:13,743 INFO: Chain [1] start processing
+2025-08-13 13:49:13,881 INFO: Chain [1] done processing
+2025-08-13 13:49:13,925 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:13,984 DEBUG: TBB already found in load path
+2025-08-13 13:49:13,988 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:13,988 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:13,996 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:14,000 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\cw0p_mzp.json
+2025-08-13 13:49:14,002 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\2xjhpya3.json
+2025-08-13 13:49:14,004 DEBUG: idx 0
+2025-08-13 13:49:14,005 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:14,005 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=31746', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\cw0p_mzp.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\2xjhpya3.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model7bgux148\\prophet_model-20250813134914.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:14,005 INFO: Chain [1] start processing
+2025-08-13 13:49:14,119 INFO: Chain [1] done processing
+2025-08-13 13:49:14,423 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:14,495 DEBUG: TBB already found in load path
+2025-08-13 13:49:14,498 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:14,499 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:14,505 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:14,507 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\58osd1kb.json
+2025-08-13 13:49:14,509 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\mao1_4ql.json
+2025-08-13 13:49:14,511 DEBUG: idx 0
+2025-08-13 13:49:14,511 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:14,511 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=66533', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\58osd1kb.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\mao1_4ql.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modellilxs9ta\\prophet_model-20250813134914.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:14,511 INFO: Chain [1] start processing
+2025-08-13 13:49:14,613 INFO: Chain [1] done processing
+2025-08-13 13:49:14,651 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:14,723 DEBUG: TBB already found in load path
+2025-08-13 13:49:14,726 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:14,727 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:14,733 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:14,735 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\7p889v_t.json
+2025-08-13 13:49:14,737 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\4f8mp2z6.json
+2025-08-13 13:49:14,739 DEBUG: idx 0
+2025-08-13 13:49:14,739 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:14,739 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=76378', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\7p889v_t.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\4f8mp2z6.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelwxnq6247\\prophet_model-20250813134914.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:14,739 INFO: Chain [1] start processing
+2025-08-13 13:49:22,941 INFO: Chain [1] done processing
+2025-08-13 13:49:23,014 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:23,078 DEBUG: TBB already found in load path
+2025-08-13 13:49:23,080 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:23,081 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:23,086 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:23,089 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\_3uv3e2c.json
+2025-08-13 13:49:23,090 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\ov_1jsfs.json
+2025-08-13 13:49:23,092 DEBUG: idx 0
+2025-08-13 13:49:23,092 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:23,092 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=23439', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\_3uv3e2c.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\ov_1jsfs.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelek6jbo7x\\prophet_model-20250813134923.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:23,092 INFO: Chain [1] start processing
+2025-08-13 13:49:26,682 INFO: Chain [1] done processing
+2025-08-13 13:49:26,726 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:26,791 DEBUG: TBB already found in load path
+2025-08-13 13:49:26,793 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:26,794 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:26,799 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:26,801 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\y2jxdyfl.json
+2025-08-13 13:49:26,803 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\4ez8l8_g.json
+2025-08-13 13:49:26,804 DEBUG: idx 0
+2025-08-13 13:49:26,804 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:26,805 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=41473', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\y2jxdyfl.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\4ez8l8_g.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelphkxo07j\\prophet_model-20250813134926.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:26,805 INFO: Chain [1] start processing
+2025-08-13 13:49:26,886 INFO: Chain [1] done processing
+2025-08-13 13:49:27,153 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:27,215 DEBUG: TBB already found in load path
+2025-08-13 13:49:27,218 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:27,218 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:27,225 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:27,226 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\ets6b169.json
+2025-08-13 13:49:27,228 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\921p4i78.json
+2025-08-13 13:49:27,230 DEBUG: idx 0
+2025-08-13 13:49:27,230 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:27,230 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=82594', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\ets6b169.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\921p4i78.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model8ltadd0z\\prophet_model-20250813134927.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:27,231 INFO: Chain [1] start processing
+2025-08-13 13:49:27,355 INFO: Chain [1] done processing
+2025-08-13 13:49:27,392 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:27,458 DEBUG: TBB already found in load path
+2025-08-13 13:49:27,461 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:27,461 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:27,467 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:27,469 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\n9nyd4oh.json
+2025-08-13 13:49:27,470 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\9uzobois.json
+2025-08-13 13:49:27,472 DEBUG: idx 0
+2025-08-13 13:49:27,472 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:27,472 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=34917', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\n9nyd4oh.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\9uzobois.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelph6furvr\\prophet_model-20250813134927.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:27,472 INFO: Chain [1] start processing
+2025-08-13 13:49:35,307 INFO: Chain [1] done processing
+2025-08-13 13:49:35,364 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:35,422 DEBUG: TBB already found in load path
+2025-08-13 13:49:35,425 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:35,426 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:35,431 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:35,433 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\wrw8n_ps.json
+2025-08-13 13:49:35,435 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\b0xzk_ub.json
+2025-08-13 13:49:35,436 DEBUG: idx 0
+2025-08-13 13:49:35,436 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:35,436 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=94765', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\wrw8n_ps.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\b0xzk_ub.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modellxmhfg5r\\prophet_model-20250813134935.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:35,436 INFO: Chain [1] start processing
+2025-08-13 13:49:43,682 INFO: Chain [1] done processing
+2025-08-13 13:49:43,719 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:43,782 DEBUG: TBB already found in load path
+2025-08-13 13:49:43,785 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:43,786 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:43,791 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:43,793 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\t10d35jb.json
+2025-08-13 13:49:43,795 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\y7pgxxji.json
+2025-08-13 13:49:43,795 DEBUG: idx 0
+2025-08-13 13:49:43,796 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:43,796 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=7228', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\t10d35jb.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\y7pgxxji.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelnqmb1jyh\\prophet_model-20250813134943.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:43,796 INFO: Chain [1] start processing
+2025-08-13 13:49:43,886 INFO: Chain [1] done processing
+2025-08-13 13:49:44,160 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:44,221 DEBUG: TBB already found in load path
+2025-08-13 13:49:44,224 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:44,224 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:44,230 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:44,232 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\zfluzszk.json
+2025-08-13 13:49:44,234 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\hkay_jv4.json
+2025-08-13 13:49:44,236 DEBUG: idx 0
+2025-08-13 13:49:44,236 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:44,236 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=62158', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\zfluzszk.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\hkay_jv4.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model4o__pwvf\\prophet_model-20250813134944.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:44,236 INFO: Chain [1] start processing
+2025-08-13 13:49:44,324 INFO: Chain [1] done processing
+2025-08-13 13:49:44,360 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:44,424 DEBUG: TBB already found in load path
+2025-08-13 13:49:44,427 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:44,427 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:44,433 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:44,435 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\pgdq5ryz.json
+2025-08-13 13:49:44,437 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\lv_eirep.json
+2025-08-13 13:49:44,439 DEBUG: idx 0
+2025-08-13 13:49:44,439 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:44,439 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=34548', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\pgdq5ryz.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\lv_eirep.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelcw6x7pft\\prophet_model-20250813134944.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:44,439 INFO: Chain [1] start processing
+2025-08-13 13:49:52,202 INFO: Chain [1] done processing
+2025-08-13 13:49:52,236 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:52,299 DEBUG: TBB already found in load path
+2025-08-13 13:49:52,302 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:52,303 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:52,308 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:52,310 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\fg1u402t.json
+2025-08-13 13:49:52,312 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\zq4y4fha.json
+2025-08-13 13:49:52,314 DEBUG: idx 0
+2025-08-13 13:49:52,314 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:52,314 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=59890', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\fg1u402t.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\zq4y4fha.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model946p268y\\prophet_model-20250813134952.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:52,314 INFO: Chain [1] start processing
+2025-08-13 13:49:56,839 INFO: Chain [1] done processing
+2025-08-13 13:49:56,874 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:56,937 DEBUG: TBB already found in load path
+2025-08-13 13:49:56,940 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:56,940 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:56,946 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:56,948 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\7xa8s3p4.json
+2025-08-13 13:49:56,949 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\sn2f1u_q.json
+2025-08-13 13:49:56,950 DEBUG: idx 0
+2025-08-13 13:49:56,950 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:56,950 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=29701', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\7xa8s3p4.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\sn2f1u_q.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelqooi3ree\\prophet_model-20250813134956.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:56,950 INFO: Chain [1] start processing
+2025-08-13 13:49:57,060 INFO: Chain [1] done processing
+2025-08-13 13:49:57,326 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:57,387 DEBUG: TBB already found in load path
+2025-08-13 13:49:57,390 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:57,391 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:57,396 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:57,398 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\xzesegn6.json
+2025-08-13 13:49:57,400 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\fokqg195.json
+2025-08-13 13:49:57,401 DEBUG: idx 0
+2025-08-13 13:49:57,402 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:57,402 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=89745', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\xzesegn6.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\fokqg195.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model_wby9m51\\prophet_model-20250813134957.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:57,402 INFO: Chain [1] start processing
+2025-08-13 13:49:57,509 INFO: Chain [1] done processing
+2025-08-13 13:49:57,544 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:49:57,609 DEBUG: TBB already found in load path
+2025-08-13 13:49:57,612 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:49:57,612 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:49:57,618 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:49:57,619 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\a6unxxl7.json
+2025-08-13 13:49:57,621 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\k9a3uhsg.json
+2025-08-13 13:49:57,623 DEBUG: idx 0
+2025-08-13 13:49:57,623 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:49:57,623 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=73660', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\a6unxxl7.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\k9a3uhsg.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelmax2u7gr\\prophet_model-20250813134957.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:49:57,623 INFO: Chain [1] start processing
+2025-08-13 13:50:05,585 INFO: Chain [1] done processing
+2025-08-13 13:50:05,619 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:05,680 DEBUG: TBB already found in load path
+2025-08-13 13:50:05,683 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:05,683 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:05,689 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:05,690 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\0_lsssi3.json
+2025-08-13 13:50:05,692 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\yc4lm7b7.json
+2025-08-13 13:50:05,692 DEBUG: idx 0
+2025-08-13 13:50:05,693 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:05,693 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=31627', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\0_lsssi3.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\yc4lm7b7.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model5fnxudow\\prophet_model-20250813135005.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:05,693 INFO: Chain [1] start processing
+2025-08-13 13:50:10,648 INFO: Chain [1] done processing
+2025-08-13 13:50:10,681 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:10,744 DEBUG: TBB already found in load path
+2025-08-13 13:50:10,747 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:10,747 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:10,753 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:10,755 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\_3pkh0on.json
+2025-08-13 13:50:10,757 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\v0mu4lt9.json
+2025-08-13 13:50:10,758 DEBUG: idx 0
+2025-08-13 13:50:10,758 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:10,758 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=68614', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\_3pkh0on.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\v0mu4lt9.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelpyc9r1j6\\prophet_model-20250813135010.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:10,758 INFO: Chain [1] start processing
+2025-08-13 13:50:10,920 INFO: Chain [1] done processing
+2025-08-13 13:50:11,201 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:11,268 DEBUG: TBB already found in load path
+2025-08-13 13:50:11,272 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:11,272 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:11,279 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\x0hq8l7f.json
+2025-08-13 13:50:11,282 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\sr_7xwbp.json
+2025-08-13 13:50:11,283 DEBUG: idx 0
+2025-08-13 13:50:11,283 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:11,283 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=30247', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\x0hq8l7f.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\sr_7xwbp.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelj05o8yqq\\prophet_model-20250813135011.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:11,283 INFO: Chain [1] start processing
+2025-08-13 13:50:11,420 INFO: Chain [1] done processing
+2025-08-13 13:50:11,457 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:11,527 DEBUG: TBB already found in load path
+2025-08-13 13:50:11,530 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:11,530 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:11,538 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\xlclfjhy.json
+2025-08-13 13:50:11,539 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\6zdjmwrq.json
+2025-08-13 13:50:11,541 DEBUG: idx 0
+2025-08-13 13:50:11,541 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:11,541 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=72652', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\xlclfjhy.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\6zdjmwrq.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model7hgoyclz\\prophet_model-20250813135011.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:11,541 INFO: Chain [1] start processing
+2025-08-13 13:50:11,729 INFO: Chain [1] done processing
+2025-08-13 13:50:11,765 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:11,835 DEBUG: TBB already found in load path
+2025-08-13 13:50:11,838 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:11,838 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:11,846 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\7f_nka0v.json
+2025-08-13 13:50:11,847 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\99pwlb87.json
+2025-08-13 13:50:11,848 DEBUG: idx 0
+2025-08-13 13:50:11,849 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:11,849 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=85516', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\7f_nka0v.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\99pwlb87.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model27m9_y29\\prophet_model-20250813135011.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:11,849 INFO: Chain [1] start processing
+2025-08-13 13:50:12,013 INFO: Chain [1] done processing
+2025-08-13 13:50:12,050 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:12,122 DEBUG: TBB already found in load path
+2025-08-13 13:50:12,125 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:12,126 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:12,135 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\9sdjgzsj.json
+2025-08-13 13:50:12,136 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\nbiw1j3q.json
+2025-08-13 13:50:12,138 DEBUG: idx 0
+2025-08-13 13:50:12,138 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:12,138 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=80159', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\9sdjgzsj.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\nbiw1j3q.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model7txhi3f6\\prophet_model-20250813135012.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:12,138 INFO: Chain [1] start processing
+2025-08-13 13:50:12,264 INFO: Chain [1] done processing
+2025-08-13 13:50:12,566 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:12,637 DEBUG: TBB already found in load path
+2025-08-13 13:50:12,640 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:12,641 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:12,648 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:12,650 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\b0h71a60.json
+2025-08-13 13:50:12,652 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\w2co182n.json
+2025-08-13 13:50:12,654 DEBUG: idx 0
+2025-08-13 13:50:12,654 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:12,654 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=70322', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\b0h71a60.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\w2co182n.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model8mdbpexi\\prophet_model-20250813135012.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:12,654 INFO: Chain [1] start processing
+2025-08-13 13:50:12,744 INFO: Chain [1] done processing
+2025-08-13 13:50:12,793 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:12,864 DEBUG: TBB already found in load path
+2025-08-13 13:50:12,867 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:12,868 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:12,874 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:12,876 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\c9gin9y3.json
+2025-08-13 13:50:12,877 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\5_quhcdv.json
+2025-08-13 13:50:12,879 DEBUG: idx 0
+2025-08-13 13:50:12,879 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:12,879 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=10353', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\c9gin9y3.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\5_quhcdv.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelh90d9vfw\\prophet_model-20250813135012.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:12,879 INFO: Chain [1] start processing
+2025-08-13 13:50:20,965 INFO: Chain [1] done processing
+2025-08-13 13:50:21,000 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:21,065 DEBUG: TBB already found in load path
+2025-08-13 13:50:21,068 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:21,068 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:21,074 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:21,076 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\jymysczo.json
+2025-08-13 13:50:21,078 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\4n9sh21f.json
+2025-08-13 13:50:21,079 DEBUG: idx 0
+2025-08-13 13:50:21,079 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:21,079 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=18410', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\jymysczo.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\4n9sh21f.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modeler3rgpmc\\prophet_model-20250813135021.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:21,079 INFO: Chain [1] start processing
+2025-08-13 13:50:24,399 INFO: Chain [1] done processing
+2025-08-13 13:50:24,453 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:24,512 DEBUG: TBB already found in load path
+2025-08-13 13:50:24,515 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:24,515 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:24,521 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:24,523 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\j3bpkh00.json
+2025-08-13 13:50:24,525 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\9ebl0aqi.json
+2025-08-13 13:50:24,526 DEBUG: idx 0
+2025-08-13 13:50:24,526 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:24,526 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=62253', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\j3bpkh00.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\9ebl0aqi.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model9z8upxtw\\prophet_model-20250813135024.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:24,526 INFO: Chain [1] start processing
+2025-08-13 13:50:24,621 INFO: Chain [1] done processing
+2025-08-13 13:50:24,877 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:24,937 DEBUG: TBB already found in load path
+2025-08-13 13:50:24,939 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:24,940 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:24,945 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:24,947 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\4yq8imej.json
+2025-08-13 13:50:24,949 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\djcxr6sz.json
+2025-08-13 13:50:24,951 DEBUG: idx 0
+2025-08-13 13:50:24,951 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:24,951 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=38906', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\4yq8imej.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\djcxr6sz.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelxwspfxww\\prophet_model-20250813135024.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:24,951 INFO: Chain [1] start processing
+2025-08-13 13:50:25,006 INFO: Chain [1] done processing
+2025-08-13 13:50:25,038 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:25,100 DEBUG: TBB already found in load path
+2025-08-13 13:50:25,103 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:25,103 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:25,109 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:25,111 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\2hl8g4bh.json
+2025-08-13 13:50:25,112 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\opuq5jmo.json
+2025-08-13 13:50:25,113 DEBUG: idx 0
+2025-08-13 13:50:25,113 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:25,113 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=75825', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\2hl8g4bh.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\opuq5jmo.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model_6y8ywlc\\prophet_model-20250813135025.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:25,113 INFO: Chain [1] start processing
+2025-08-13 13:50:25,217 INFO: Chain [1] done processing
+2025-08-13 13:50:25,255 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:25,309 DEBUG: TBB already found in load path
+2025-08-13 13:50:25,312 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:25,313 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:25,319 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:25,321 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\yx3oscvn.json
+2025-08-13 13:50:25,323 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\2ji_pgzi.json
+2025-08-13 13:50:25,324 DEBUG: idx 0
+2025-08-13 13:50:25,324 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:25,324 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=50259', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\yx3oscvn.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\2ji_pgzi.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model5lxa28pz\\prophet_model-20250813135025.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:25,324 INFO: Chain [1] start processing
+2025-08-13 13:50:25,468 INFO: Chain [1] done processing
+2025-08-13 13:50:25,509 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:25,578 DEBUG: TBB already found in load path
+2025-08-13 13:50:25,581 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:25,581 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:25,587 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:25,589 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\qa672jb7.json
+2025-08-13 13:50:25,591 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\2no21bze.json
+2025-08-13 13:50:25,593 DEBUG: idx 0
+2025-08-13 13:50:25,593 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:25,593 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=99428', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\qa672jb7.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\2no21bze.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelad9pfuox\\prophet_model-20250813135025.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:25,593 INFO: Chain [1] start processing
+2025-08-13 13:50:25,653 INFO: Chain [1] done processing
+2025-08-13 13:50:25,965 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:26,024 DEBUG: TBB already found in load path
+2025-08-13 13:50:26,027 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:26,027 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:26,034 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:26,036 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\xmh3xs56.json
+2025-08-13 13:50:26,038 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\d7i6pn63.json
+2025-08-13 13:50:26,039 DEBUG: idx 0
+2025-08-13 13:50:26,040 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:26,040 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=16318', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\xmh3xs56.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\d7i6pn63.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelx4d5wf44\\prophet_model-20250813135026.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:26,040 INFO: Chain [1] start processing
+2025-08-13 13:50:26,115 INFO: Chain [1] done processing
+2025-08-13 13:50:26,160 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:26,271 DEBUG: TBB already found in load path
+2025-08-13 13:50:26,277 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:26,277 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:26,291 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:26,313 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\ajbnpubu.json
+2025-08-13 13:50:26,316 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\v5ip4it7.json
+2025-08-13 13:50:26,318 DEBUG: idx 0
+2025-08-13 13:50:26,319 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:26,319 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=49489', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\ajbnpubu.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\v5ip4it7.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelj442f3fc\\prophet_model-20250813135026.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:26,319 INFO: Chain [1] start processing
+2025-08-13 13:50:26,572 INFO: Chain [1] done processing
+2025-08-13 13:50:26,614 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:26,697 DEBUG: TBB already found in load path
+2025-08-13 13:50:26,700 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:26,700 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:26,707 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:26,710 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\vj_jfywu.json
+2025-08-13 13:50:26,712 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\v72ex6cu.json
+2025-08-13 13:50:26,714 DEBUG: idx 0
+2025-08-13 13:50:26,714 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:26,714 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=59403', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\vj_jfywu.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\v72ex6cu.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelrl0c8qfa\\prophet_model-20250813135026.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:26,714 INFO: Chain [1] start processing
+2025-08-13 13:50:26,817 INFO: Chain [1] done processing
+2025-08-13 13:50:26,856 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:26,932 DEBUG: TBB already found in load path
+2025-08-13 13:50:26,935 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:26,936 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:26,942 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:26,944 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\d5k50iwo.json
+2025-08-13 13:50:26,945 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\80l823on.json
+2025-08-13 13:50:26,946 DEBUG: idx 0
+2025-08-13 13:50:26,946 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:26,946 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=8149', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\d5k50iwo.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\80l823on.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelp88hpfsx\\prophet_model-20250813135026.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:26,946 INFO: Chain [1] start processing
+2025-08-13 13:50:27,035 INFO: Chain [1] done processing
+2025-08-13 13:50:27,330 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:27,399 DEBUG: TBB already found in load path
+2025-08-13 13:50:27,402 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:27,403 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:27,408 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:27,411 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\aay4t0k_.json
+2025-08-13 13:50:27,412 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\pemgwm86.json
+2025-08-13 13:50:27,414 DEBUG: idx 0
+2025-08-13 13:50:27,414 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:27,414 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=48093', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\aay4t0k_.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\pemgwm86.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model2tw49exk\\prophet_model-20250813135027.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:27,414 INFO: Chain [1] start processing
+2025-08-13 13:50:27,532 INFO: Chain [1] done processing
+2025-08-13 13:50:27,570 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:27,638 DEBUG: TBB already found in load path
+2025-08-13 13:50:27,641 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:27,641 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:27,647 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:27,650 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\15j4cosw.json
+2025-08-13 13:50:27,652 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\vprga5hj.json
+2025-08-13 13:50:27,653 DEBUG: idx 0
+2025-08-13 13:50:27,654 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:27,654 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=60047', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\15j4cosw.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\vprga5hj.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_model9w0exf6n\\prophet_model-20250813135027.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:27,654 INFO: Chain [1] start processing
+2025-08-13 13:50:27,878 INFO: Chain [1] done processing
+2025-08-13 13:50:27,915 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:27,981 DEBUG: TBB already found in load path
+2025-08-13 13:50:27,984 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:27,984 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:27,990 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:27,992 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\hyf0lbpk.json
+2025-08-13 13:50:27,995 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\jzahyjhl.json
+2025-08-13 13:50:27,997 DEBUG: idx 0
+2025-08-13 13:50:27,997 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:27,997 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=80215', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\hyf0lbpk.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\jzahyjhl.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelu_wef4bv\\prophet_model-20250813135027.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:27,997 INFO: Chain [1] start processing
+2025-08-13 13:50:28,146 INFO: Chain [1] done processing
+2025-08-13 13:50:28,183 DEBUG: cmd: where.exe tbb.dll
+cwd: None
+2025-08-13 13:50:28,258 DEBUG: TBB already found in load path
+2025-08-13 13:50:28,261 INFO: Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-08-13 13:50:28,262 INFO: Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-08-13 13:50:28,269 INFO: n_changepoints greater than number of observations. Using 18.
+2025-08-13 13:50:28,271 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\bkwcpl9w.json
+2025-08-13 13:50:28,272 DEBUG: input tempfile: C:\Users\gamer\AppData\Local\Temp\tmpq05valdb\n3xx976k.json
+2025-08-13 13:50:28,273 DEBUG: idx 0
+2025-08-13 13:50:28,273 DEBUG: running CmdStan, num_threads: None
+2025-08-13 13:50:28,273 DEBUG: CmdStan args: ['C:\\Users\\gamer\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=32152', 'data', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\bkwcpl9w.json', 'init=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\n3xx976k.json', 'output', 'file=C:\\Users\\gamer\\AppData\\Local\\Temp\\tmpq05valdb\\prophet_modelrp9464jf\\prophet_model-20250813135028.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-08-13 13:50:28,273 INFO: Chain [1] start processing
+2025-08-13 13:50:28,379 INFO: Chain [1] done processing
