@@ -128,16 +128,3 @@ Edit constants at the top of `shift_flagger_2.0.py`:
 - Parameterize input/output paths via CLI args or a small config file (YAML/JSON).
 - Add unit tests for data preprocessing helpers and model training.
 
-## License
-
-MIT — feel free to reuse and adapt.
-
----
-
-If you'd like, I can also:
-
-- Generate a `requirements.txt` with pinned versions.
-- Add CLI flags to the scripts for input/output paths.
-- Create a small GitHub Actions workflow to run periodic retraining.
-
-Tell me which of the above you'd like me to do next.
