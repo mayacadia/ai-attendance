@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# Data, models, plots (don't store large binaries here)
+employee_models/
+company_models/
+prophet_models/
+model_plots/
+attendance_plots/
+*.pkl
+*.joblib
+*.xlsx
